@@ -1,0 +1,12 @@
+{
+  "name": "biome-repro-10838",
+  "private": true,
+  "scripts": {
+    "repro": "biome check --write --only=assist/source/useSortedAttributes repro.tsx",
+    "repro:config": "biome check --write repro.tsx",
+    "repro:variants": "biome check --write --only=assist/source/useSortedAttributes variants/"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.3"
+  }
+}
